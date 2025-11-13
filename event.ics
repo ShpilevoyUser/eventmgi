@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Online Lectorium "Mir Glazami Inzhenera"//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+DTSTART;TZID=Europe/Moscow:20251121T190000
+DTEND;TZID=Europe/Moscow:20251121T203000
+SUMMARY:Бесплатный вебинар Онлайн лектория «Мир Глазами Инженера»
+DESCRIPTION:Присоединяйтесь к бесплатному вебинару онлайн лектория «Мир Глазами Инженера».
+LOCATION:Онлайн
+END:VEVENT
+END:VCALENDAR
